@@ -18,3 +18,7 @@ jupyter
 
 # Testing
 pytest
+
+# Live Data
+pandas_market_calendars
+alpaca-py
