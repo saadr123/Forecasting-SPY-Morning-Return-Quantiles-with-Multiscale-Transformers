@@ -1,0 +1,7 @@
+model,pinball,pinball_15m,pinball_30m,pinball_60m,median_mae,coverage_80,width,seed
+standard transformer,0.0651,0.05,0.0618,0.0833,0.1998,0.7347,0.5711,0
+standard transformer,0.0659,0.0515,0.0616,0.0845,0.2044,0.7693,0.5836,1
+standard transformer,0.0658,0.0508,0.0619,0.0847,0.2058,0.7693,0.6051,2
+multiscale transformer,0.0659,0.051,0.0623,0.0844,0.2056,0.796,0.6192,0
+multiscale transformer,0.0657,0.0514,0.0617,0.084,0.2033,0.748,0.5635,1
+multiscale transformer,0.0652,0.0509,0.0611,0.0836,0.2036,0.804,0.6333,2

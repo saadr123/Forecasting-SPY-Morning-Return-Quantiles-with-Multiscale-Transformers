@@ -1,0 +1,6 @@
+model,pinball,pinball_15m,pinball_30m,pinball_60m,median_mae,coverage_80,width
+time of day quantiles,0.0598,0.0435,0.0566,0.0792,0.183,0.7811,0.5639
+linear quantile regression,0.0576,0.0412,0.0545,0.0769,0.183,0.8394,0.628
+LightGBM,0.0577,0.0413,0.0546,0.0772,0.183,0.8112,0.5846
+standard transformer,0.0577,0.0417,0.0546,0.0769,0.1853,0.8213,0.596
+multiscale transformer,0.0574,0.0414,0.0545,0.0763,0.1829,0.8474,0.624

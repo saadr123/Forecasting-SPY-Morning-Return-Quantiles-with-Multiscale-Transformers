@@ -1,0 +1,9 @@
+A,B,mean_diff (A-B),ci_low,ci_high,clear_difference
+standard transformer,time of day quantiles,-0.002,-0.0044,0.0001,False
+multiscale transformer,time of day quantiles,-0.0024,-0.0045,-0.0006,True
+linear quantile regression,time of day quantiles,-0.0022,-0.0042,-0.0006,True
+LightGBM,time of day quantiles,-0.0021,-0.0036,-0.0007,True
+multiscale transformer,standard transformer,-0.0003,-0.0011,0.0003,False
+standard transformer,LightGBM,0.0,-0.001,0.001,False
+multiscale transformer,LightGBM,-0.0003,-0.0013,0.0005,False
+standard transformer,linear quantile regression,0.0002,-0.0006,0.001,False
