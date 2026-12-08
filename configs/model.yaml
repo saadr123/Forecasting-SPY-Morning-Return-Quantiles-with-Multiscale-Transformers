@@ -1,0 +1,60 @@
+# Architecture and training settings used in DL_proj_StarterCode.ipynb.
+# This file documents the run reported in results/; the notebook holds the
+# values it actually executes.
+
+task:
+  input_minutes: 30
+  input_features: 18
+  horizons_minutes: [15, 30, 60]
+  quantiles: [0.1, 0.5, 0.9]
+  outputs: 9            # 3 horizons x 3 quantiles
+
+shared_encoder:
+  d_model: 64
+  encoder_layers: 2
+  attention_heads: 4
+  feedforward_dim: 128
+  dropout: 0.1
+  positional_embedding: learned   # nn.Embedding over 30 positions
+  pooling: mean                   # average over the 30 time steps
+  head: linear                    # 64 -> 9, then ordered via softplus gaps
+
+standard_transformer:             # STQM
+  input_projection: linear        # 18 -> 64
+
+multiscale_transformer:           # MTQM
+  conv_kernels: [3, 5, 15]        # minutes
+  conv_channels_each: 16          # concatenated to 48
+  conv_stride: 1
+  conv_padding: same              # keeps 30 time steps
+  projection_after_concat: 48     # -> 64
+
+training:
+  loss: pinball
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 64
+  max_epochs: 40
+  early_stopping_patience: 6
+  early_stopping_metric: validation_pinball
+  seeds: [0, 1, 2]
+  prediction: mean of the three seeds
+
+lightgbm:
+  objective: quantile
+  n_estimators: 500
+  learning_rate: 0.03
+  num_leaves: 15
+  min_child_samples: 100
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.8
+  random_state: 0
+  early_stopping_rounds: 50
+
+linear_quantile_regression:
+  features: 13          # summaries of the 30-minute window
+  standardized: true
+  max_iter: 2000
+  fits: 9               # one per horizon and quantile

@@ -1,0 +1,41 @@
+# Split boundaries as they came out of the accepted-sample checks.
+# Splits are by trading day, so no day appears in two partitions.
+
+dataset_version: spy_quantiles_20261024T165715_746627Z
+symbol: SPY
+source: alpaca sip consolidated feed
+bar_interval: 1min
+timezone: America/New_York
+forecast_origin: "10:00"        # input window is 9:30 through 9:59
+
+train:
+  start: 2016-02-02
+  end: 2024-12-31
+  windows: 24492
+  days: 2239
+  sampling: every 30 minutes through the session
+
+validation:
+  start: 2025-01-01
+  end: 2025-12-31
+  windows: 250
+  days: 250
+  sampling: opening window only
+  used_for: early stopping and model selection
+
+test:
+  start: 2026-01-02
+  end: 2026-08-31
+  windows: 166
+  days: 166
+  sampling: opening window only
+  used_for: final evaluation, loaded once after choices were frozen
+
+normalization:
+  fit_on: accepted training samples only
+  applied_to: [validation, test, live]
+
+evaluation:
+  metric: pinball loss in percentage-return units
+  also_reported: [median_mae, coverage_80, interval_width]
+  significance: five-day block bootstrap, 10000 resamples, 95 percent interval
