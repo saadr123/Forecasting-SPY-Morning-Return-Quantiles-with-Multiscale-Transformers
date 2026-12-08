@@ -1,12 +1,13 @@
 # Data
 numpy
 pandas
-pyarrow
+pyarrow               
 
 # Models
 torch
 scikit-learn
-xgboost
+lightgbm
+statsmodels
 
 # Config and environment
 pyyaml
@@ -22,3 +23,7 @@ pytest
 # Live Data
 pandas_market_calendars
 alpaca-py
+
+
+
+
