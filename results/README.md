@@ -140,3 +140,11 @@ paper quote the same numbers.
 
 To regenerate everything here, run the export cell at the bottom of
 `DL_proj_StarterCode.ipynb` after the notebook has run top to bottom.
+
+README.md
+test_bootstrap.csv
+test_results.csv
+validation_baselines.csv
+validation_seed_summary.csv
+validation_seed_table.csv
+figures/  (4 PNGs)
