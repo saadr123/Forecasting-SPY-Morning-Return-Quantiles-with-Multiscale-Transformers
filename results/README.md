@@ -7,13 +7,12 @@ The test partition was loaded once, after every model choice was frozen.
 
 | File | What it holds |
 | --- | --- |
-| `test_results.csv` | Scores for all five models on the 166 test mornings. |
-| `test_bootstrap.csv` | Five-day block bootstrap on test days, eight model pairs, 95% intervals. |
+| `tables/test_results.csv` | Scores for all five models on the 166 test mornings. |
+| `tables/test_bootstrap.csv` | Five-day block bootstrap on test days, eight model pairs, 95% intervals. |
+| `tables/validation_seed_table.csv` | Both Transformers on validation, one row per seed. |
+| `tables/validation_seed_summary.csv` | Mean and standard deviation across the three seeds. |
 | `validation_baselines.csv` | The three baselines on the 250 validation mornings. |
-| `validation_seed_table.csv` | Both Transformers on validation, one row per seed. |
-| `validation_seed_summary.csv` | Mean and standard deviation across the three seeds. |
 | `figures/` | The four diagnostic plots. |
-| `tables/` | Screenshots of the same tables as they appeared in the notebook. |
 
 ## The test set
 
