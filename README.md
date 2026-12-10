@@ -56,9 +56,9 @@ about. Splits are by trading day, so no day appears in two splits.
 Normalization statistics are fit on training samples only and saved, then
 reused everywhere else.
 
-The data files are not in this repository because of size. `DL_data.ipynb`
-rebuilds them from Alpaca and writes the `.npz` and `.parquet` files the
-training notebook expects.
+The data files are not in this repository because of size. See the download
+link at the top of this README, or rebuild them with `DL_data.ipynb`, which
+writes the `.npz` and `.parquet` files the training notebook expects.
 
 ## How we score
 
