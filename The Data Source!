@@ -1,4 +1,0 @@
-The dataset folder is too large for GitHub (~110 MB). Download it here:
-https://drive.google.com/drive/folders/1cV0qlTfdmTsXWhvg5QWBiKEHpe518TlO?usp=drive_link
-. Unzip it anywhere and pass the path to `--dataset-dir`.
-Alternatively, `DL_data.ipynb` rebuilds it from Alpaca.
