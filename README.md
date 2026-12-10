@@ -3,6 +3,13 @@
 MSML612 Deep Learning course project, University of Maryland.
 Bradley Scott, Saad Rehman, Ankan Roy.
 
+The data files are not in this repository because of size. Download the
+dataset folder here:
+# https://drive.google.com/drive/folders/1cV0qlTfdmTsXWhvg5QWBiKEHpe518TlO?usp=drive_link
+
+Unzip it anywhere and pass the path to `--dataset-dir`. Alternatively,
+`DL_data.ipynb` rebuilds it from Alpaca.
+
 ## What this is
 
 At 10:00 a.m. Eastern we take the 30 one-minute SPY bars from 9:30 through 9:59
